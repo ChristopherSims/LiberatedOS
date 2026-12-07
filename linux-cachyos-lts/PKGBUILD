@@ -151,7 +151,7 @@ fi
 
 pkgbase="linux-$_pkgsuffix"
 _major=6.18
-_minor=65
+_minor=67
 #_minorc=$((_minor+1))
 #_rcver=rc8
 pkgver=${_major}.${_minor}
@@ -192,7 +192,7 @@ makedepends=(
 )
 
 _patchsource="https://raw.githubusercontent.com/cachyos/kernel-patches/master/${_major}"
-_nv_ver=620.73.04
+_nv_ver=620.85.02
 _nv_pkg="NVIDIA-Linux-x86_64-${_nv_ver}"
 _nv_open_pkg="NVIDIA-kernel-module-source-${_nv_ver}"
 _nv_580xx_ver=580.196.07
@@ -226,7 +226,7 @@ fi
 # ZFS support
 if [ "$_build_zfs" = "yes" ]; then
     makedepends+=(git)
-    source+=("git+https://github.com/cachyos/zfs.git#commit=fb48c76e17d3e0092fbba430a9eec1960e1b9961")
+    source+=("git+https://github.com/cachyos/zfs.git#commit=ee9e4c47d2e1693b5c74ddceda8b528be3870b73")
 fi
 
 
@@ -802,6 +802,6 @@ for _p in "${pkgname[@]}"; do
     }"
 done
 
-b2sums=('e7a85d6babad71daf926b1d4dc7c1c378f53f2d37af16750748d8f29eef9efb5decb087fb0be9913ce98ba8f2a8f68b32151b40670abb4d979689235144c3306'
+b2sums=('aefd09db1ab7c5703a3bb7c8ea23864761858bc2ae1e0399f138cbf585b6cdf63f3b0480524e056df2a26ded60bf7c8d135c7da694fa539566bf86fc2fcde11d'
         'SKIP'
         '8376a3390a7651faee8a82915ac3554019f3d24460aaaaa3aa3426ad31b82e3e40c3f202d0422646c01b3e243ded856b97603b3206f7a2572c00f676716346fb')
